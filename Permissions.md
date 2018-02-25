@@ -1,0 +1,25 @@
+States is currently using the `FCL Permissions Prototype`, I'm aware there probably a permissions system in Forge, but I didn't check out that one yet, and I just need one check if someone is admin or not, so FCL is alright.
+
+***
+`null` - means it's impossible or someone else's task<br>
+`true` - means it's allowed or permitted<br>
+`false` - means the opposite of the above
+
+# Chunks
+All tables are based on the [`ChunkType`](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/api/ChunkType.java)
+
+Be aware if it's written
+- `Player` - it's meant if the player is the actual owner of the Chunk.
+- `Company` - the company executive
+- `District` - the district manager
+- `Municipality` - the mayor of the municipality
+- `State` - either a council member of the leader
+
+unless otherwise stated.
+
+## Table of access to the `sell` function of a Chunk.
+
+| Chunk Type | Player | Company | District | Municipality | State |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| NORMAL | `null` | `null` | `true` | `true` | `null` |
+| NORMAL | `null` | `null` | `true` | `true` | `null` |

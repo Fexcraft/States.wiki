@@ -28,3 +28,15 @@ unless otherwise stated.
 | DISTRICT | `null` | `null` | `true` | `true` | `true` |
 | MUNICIPAL | `null` | `null` | `false` | `true` | `true` |
 | STATE OWNED | `null` | `null` | `false` | `false` | `true` |
+
+## Table of access to the `link` and `whitelist` function of a Chunk.
+
+| Chunk Type | Player | Company | District | Municipality | State |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| NORMAL | `null` | `null` | `true` | `true` | `null` |
+| PUBLIC | `null` | `null` | `null` | `null` | `null` |
+| PRIVATE | `true` | `null` | `false` | `true` | `true` |
+| COMPANY | `null` | `true` | `false` | `false` | `true` |
+| DISTRICT | `null` | `null` | `true` | `true` | `false` |
+| MUNICIPAL | `null` | `null` | `false` | `true` | `false` |
+| STATE OWNED | `null` | `null` | `false` | `false` | `true` |

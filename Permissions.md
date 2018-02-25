@@ -33,10 +33,10 @@ unless otherwise stated.
 
 | Chunk Type | Player | Company | District | Municipality | State |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| NORMAL | `null` | `null` | `true` | `true` | `null` |
+| NORMAL | `null` | `null` | `true` | `true` | `true` |
 | PUBLIC | `null` | `null` | `null` | `null` | `null` |
-| PRIVATE | `true` | `null` | `false` | `true` | `true` |
-| COMPANY | `null` | `true` | `false` | `false` | `true` |
+| PRIVATE | `true` | `null` | `false` | `true` | `false` |
+| COMPANY | `null` | `true` | `false` | `false` | `false` |
 | DISTRICT | `null` | `null` | `true` | `true` | `false` |
 | MUNICIPAL | `null` | `null` | `false` | `true` | `false` |
 | STATE OWNED | `null` | `null` | `false` | `false` | `true` |

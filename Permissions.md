@@ -13,7 +13,7 @@ Be aware if it's written
 - `Company` - the company executive
 - `District` - the district manager
 - `Municipality` - the mayor of the municipality
-- `State` - either a council member of the leader
+- `State` - either a council member or the leader
 
 unless otherwise stated.
 

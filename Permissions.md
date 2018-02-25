@@ -17,7 +17,7 @@ Be aware if it's written
 
 unless otherwise stated.
 
-## Table of access to the `sell` function of a Chunk.
+## Table of access to the `sell` and `set` function of a Chunk.
 
 | Chunk Type | Player | Company | District | Municipality | State |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |

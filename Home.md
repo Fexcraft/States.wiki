@@ -1,3 +1,4 @@
 Welcome to the States wiki!
 
-- [Permissions](https://github.com/Fexcraft/States/wiki/Permissions)
+- [Permissions (OUTDATED)](https://github.com/Fexcraft/States/wiki/Permissions)
+- [Instalattion](https://github.com/Fexcraft/States/wiki/Installation)

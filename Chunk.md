@@ -15,7 +15,7 @@ With chunks you can:
 
 ## Chunk Types
 As of now they are:
-- NORMAL - accessible by municipality members (default state)
+- NORMAL - accessible by municipality members (default chunk type)
 - PUBLIC - accessible by anyone
 - PRIVATE - accessible by the owner/whitelist
 - COMPANY - accessible by the company (members/employees)

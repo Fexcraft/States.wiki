@@ -1,5 +1,5 @@
 A `Chunk` is kind of the "base" unit in `States`. Districts consist of Chunks, Municipalities consist of Districts, and States consist of Municipalities, as such, Chunks being the Root.<br>
-States does append a custom data compound (custom forge capabilities) to every Chunk which does get loaded into the World.
+States does append a custom data compound (custom forge capabilities) to every (Vanilla-)Chunk which does get loaded into the World.
 
 With chunks you can:
 - a chunk can be claimed, beware though that there are no means for a normal player to `unclaim`, once claimed, a chunk remains claimed, you can "reclaim" them into another district though, implying the district has the same municipality.

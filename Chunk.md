@@ -22,6 +22,7 @@ As of now they are:
 - DISTRICT - accessible by the district manager / municipality council / state council
 - MUNICIPALITY - accessible by the municipality council / state council
 - STATEOWNED - accessible by the state council
+
 (See: [ChunkTypes](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/api/ChunkType.java))
 
 ## Command

@@ -1,4 +1,4 @@
-"Companies" are a planned datatype.
+"Companies" is a planned datatype.
 - Players will be able to join a company and "work" for it.
 - Companies will be able to buy/sell chunks, but where they can buy chunks depends on their "type", that way e.g. an industrial company cannot settle in residental or agricultural [Districts](https://github.com/Fexcraft/States/wiki/District), and so on.
 - Companies will also have to pay tax.

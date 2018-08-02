@@ -1,6 +1,9 @@
-States is currently using the `FCL Permissions Prototype`, I'm aware there probably a permissions system in Forge, but I didn't check out that one yet, and I just need one check if someone is admin or not, so FCL is alright.
+States is currently using an internal permissions system, only exception being the `states.external.admin` permission node which works with the Forge Permissions API.
+For the rest, check out this:
+https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/util/StatesPermissions.java#L119
 
-***
+****
+## Data bellow may be outdated.
 `null` - means it's impossible or someone else's task<br>
 `true` - means it's allowed or permitted<br>
 `false` - means the opposite of the above

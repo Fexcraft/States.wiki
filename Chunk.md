@@ -3,7 +3,7 @@ States does append a custom data compound (custom forge capabilities) to every (
 
 With chunks you can:
 - a chunk can be claimed, beware though that there are no means for a normal player to `unclaim`, once claimed, a chunk remains claimed, you can "reclaim" them into another district though, implying the district has the same municipality.
-- a chunk can be temporarily claimed, that means if you claim it, it will be accessible for 1 day, after that period it unclaims automatically, temporary claimed chunk are also limited to specific block levels (configurable) so that people cannot exploit it to mine/etc. (temporary claims can be disabled in config, and are disabled if wilderness isn't protected)
+- a chunk can be temporarily claimed, that means if you claim it, it will be accessible for 1 day, after that period it unclaims automatically, temporary claimed chunk are also limited to specific block levels (configurable) so that people cannot exploit it to mine/etc. (temporary claims can be disabled in config, and are disabled if wilderness isn't protected), a temporary claim costs 10% of the chunk's price!
 - chunks can be bought and sold! (who can and who cannot depends on the buyers permissions / district settings)
 - < it is planned to make chunks rentable >
 - chunk can be linked to each other! Changes to the main chunk the others been linked to will apply to the linked chunks, such as change of the owner or chunk type

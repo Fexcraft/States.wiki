@@ -6,7 +6,7 @@ With chunks you can:
 - a chunk can be temporarily claimed, that means if you claim it, it will be accessible for 1 day, after that period it unclaims automatically, temporary claimed chunk are also limited to specific block levels (configurable) so that people cannot exploit it to mine/etc. (temporary claims can be disabled in config, and are disabled if wilderness isn't protected), a temporary claim costs 10% of the chunk's price!
 - chunks can be bought and sold! (who can and who cannot depends on the buyers permissions / district settings)
 - < it is planned to make chunks rentable >
-- chunk can be linked to each other! Changes to the main chunk the others been linked to will apply to the linked chunks, such as change of the owner or chunk type
+- chunk can be linked to each other! Changes to the main chunk will be applied to the linked chunks, such as change of the owner or chunk type
 - chunks have a `whitelist` of which players (eventually [Companies](https://github.com/Fexcraft/States/wiki/Company)) can access it.
 - chunks can be force-loaded, for a by the server specified fee (the municipality has to pay it)
 - **chunks are taxable**, the tax is either the default district tax, or a custom tax (set by district manager/municipality mayor)

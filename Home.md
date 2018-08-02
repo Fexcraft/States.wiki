@@ -24,4 +24,5 @@ FSMM Data:
 - [Discord Integration](https://github.com/Fexcraft/States/wiki/Discord_Integration)
 - [Tax System](https://github.com/Fexcraft/States/wiki/Tax_System)
 - [Overview Map](https://github.com/Fexcraft/States/wiki/Area_Map)
+- [Location Update GUI](https://github.com/Fexcraft/States/wiki/Location_Update)
 - [Force Loaded Chunks ("Chunkloader")](https://github.com/Fexcraft/States/wiki/Force_Loaded_Chunk)

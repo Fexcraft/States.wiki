@@ -4,3 +4,4 @@
 - Companies will also have to pay tax.
 - It is planned that players will be able to create "Bank" type companies, to create [Banks](https://github.com/Fexcraft/States/wiki/FSMM_Bank).
 - Companies can buy chunks in other states, unless they got banned from there.
+- Companies will eventually hold an [Account](https://github.com/Fexcraft/States/wiki/FSMM_Account).

@@ -33,4 +33,4 @@ Unclaiming chunks is not an Option in States, unless you are Admin/Operator.
 - - - - -
 # To be continued, someday.
 - - - - -
-Make sure to setup a mailbox for wilderness! See [Mailboxes.](https://github.com/Fexcraft/States/wiki/Sign_Mailbox)
+## Make sure to setup a mailbox for wilderness! See [Mailboxes.](https://github.com/Fexcraft/States/wiki/Sign_Mailbox)

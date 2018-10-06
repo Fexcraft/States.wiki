@@ -23,6 +23,7 @@ FSMM Data:
 
 ## Other features
 - [Sign Shops](https://github.com/Fexcraft/States/wiki/Sign_Shops)
+- [Mailboxes](https://github.com/Fexcraft/States/wiki/Sign_Mailbox)
 - [Discord Integration](https://github.com/Fexcraft/States/wiki/Discord_Integration)
 - [Tax System](https://github.com/Fexcraft/States/wiki/Tax_System)
 - [Overview Map](https://github.com/Fexcraft/States/wiki/Area_Map)

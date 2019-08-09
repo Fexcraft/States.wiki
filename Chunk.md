@@ -1,17 +1,39 @@
-A `Chunk` is kind of the "base" unit in `States`. Districts consist of Chunks, Municipalities consist of Districts, and States consist of Municipalities, as such, Chunks being the Root.<br>
-States does append a custom data compound (custom forge capabilities) to every (Vanilla-)Chunk which does get loaded into the World.
+```yml
+# Data Overview
+DataType: Chunk
+Type: Protection Layer
+Command: /ck
+Save Location: ./<world>/states/chunks/<region>/<here>.json
+```
+_Chunks_ are the "base" unit of _States_. [[District]]s consist of Chunks,    
+[[Municipality]]/ies consits of Districts, and [[State]]s consist of Municipalities.    
+Chunks are the root.
 
-With chunks you can:
-- a chunk can be claimed, beware though that there are no means for a normal player to `unclaim`, once claimed, a chunk remains claimed, you can "reclaim" them into another district though, implying the district has the same municipality.
-- a chunk can be temporarily claimed, that means if you claim it, it will be accessible for 1 day, after that period it unclaims automatically, temporary claimed chunk are also limited to specific block levels (configurable) so that people cannot exploit it to mine/etc. (temporary claims can be disabled in config, and are disabled if wilderness isn't protected), a temporary claim costs 10% of the chunk's price!
-- chunks can be bought and sold! (who can and who cannot depends on the buyers permissions / district settings)
-- < it is planned to make chunks rentable >
-- chunk can be linked to each other! Changes to the main chunk will be applied to the linked chunks, such as change of the owner or chunk type
-- chunks have a `whitelist` of which players (eventually [Companies](https://github.com/Fexcraft/States/wiki/Company)) can access it.
-- chunks can be force-loaded, for a by the server specified fee (the municipality has to pay it)
-- **chunks are taxable**, the tax is either the default district tax, or a custom tax (set by district manager/municipality mayor)
-- chunks have various **Types** (see bellow)
-- a chunk can be owned by any of the `Types`, this also includes player or company owned chunks!
+The _States_ Mod appends custom ForgeCapabilities to every (vanilla) chunk    
+which does get loaded into the world.
+
+A chunk can be:
+ - `claimed`, beware though, chunks in states cannot be unclaimed (unless admin)    
+once claimed, the chunk remains claimed, you can although "reclaim" it into another    
+district - it must be of the same municipality though
+- `temporary claimed`, a temporary claim costs 10% of the chunks claim price and    
+is automatically unclaimed the next day, for grief prevention or exploits it gives    
+only access to a specific block level - configured in config    
+temporary claims are useful if you want - for example - to build roads to places    
+which are a distance a part, which is unclaimed/wilderness
+- `bought & sold`
+- _`renting is planned`_
+- `linked` - chunks cann be linked to other chunks, if the "core" chunk's owner    
+changes, so does the owner of the linked chunks, same goes with tax and other
+- `have a whitelist` - you can list which players (eventually [[Company]]/ies)    
+can have access to your chunk (break/place/interact with blocks)
+- `force-loaded` - chunks can be force-loaded for a by the server specified fee    
+(the municipality has to pay it, and the server config can set a max per municipality)
+- `taxed` - chunks are taxable, the tax is either dependent on the district's    
+tax settings, or a custom tax for the specific chunk can be set    
+(by district manager or municipality mayor)
+- `type changed` - chunkes have various types, see bellow, a chunk can be owned by    
+any of the _Protection Layers_, by Players, or Companies.
 
 ## Chunk Types
 As of now they are:

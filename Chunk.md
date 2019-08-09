@@ -15,13 +15,13 @@ With chunks you can:
 
 ## Chunk Types
 As of now they are:
-- NORMAL - accessible by municipality members (default chunk type)
-- PUBLIC - accessible by anyone
-- PRIVATE - accessible by the owner/whitelist
-- COMPANY - accessible by the company (members/employees)
-- DISTRICT - accessible by the district manager / municipality council / state council
-- MUNICIPALITY - accessible by the municipality council / state council
-- STATEOWNED - accessible by the state council
+- `NORMAL` - accessible by municipality members (default chunk type)
+- `PUBLIC` - accessible by anyone
+- `PRIVATE` - accessible by the owner/whitelist
+- `COMPANY` - accessible by the company (members/employees)
+- `DISTRICT` - accessible by the district manager / municipality council / state council
+- `MUNICIPALITY` - accessible by the municipality council / state council
+- `STATEOWNED` - accessible by the state council
 
 (See: [ChunkTypes](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/api/ChunkType.java))
 

@@ -4,19 +4,33 @@ This wiki is not fully done, but we hope to be able to work on it.
 You may want to check the [[Basic Guide]]!
 
 ## General Overview
-- Layers
-  - [[Chunk]]
-  - [[District]]
-  - [[Municipality]]
-  - [[State]]
-  - [[Union]]
-- User Data
-  - [[Player]]
-  - [[Company]]
-- FSMM Data
-  - [[Account]]
-  - [[Bank]]
-- Other Features
+- Data Compounds
+  - Terrain Layers
+    - [[Chunk]]
+    - [[District]]
+    - [[Municipality]]
+    - [[State]]
+    - [[Union]]
+  - Player related
+    - [[Player]]
+    - [[Company]]
+  - FSMM data
+    - [[Account]]
+    - [[Bank]]
+- Commands
+  - Exceptional commands
+    - `st-debug` - [[Debug Command]]
+    - `st-admin` - [[Admin Command]]
+    - `st-gui` - _command to open GUI_
+  - General Commands
+    - `ck` - [[Chunk Command]]
+    - `dis` - [[District Command]]
+    - `mun` - [[Municipality Command]]
+    - `st` - [[State Command]]
+  - Player Commands
+    - `nick` - [[Nick Command]]
+    - `mail` - [[Mail Command]]
+- Features (Other)
   - [[Sign Shops]]
   - [[Sign Mailbox]]
   - [[Discord Integration]]
@@ -24,6 +38,6 @@ You may want to check the [[Basic Guide]]!
   - [[Overview Map]]
   - [[Location Update]] (GUI)
   - [[Force Loaded Chunk]]s ("Chunkloader")
-- Yet Other
+- Generic
   - [[Permissions]]
   - [[Installation]]

@@ -3,6 +3,8 @@ This wiki is not fully done, but we hope to be able to work on it.
 
 You may want to check the [[Basic Guide]]!
 
+# **NOTE:** WIKI IS NOT UP TO DATE MOST PART
+
 ## General Overview
 - Data Compounds
   - Terrain Layers

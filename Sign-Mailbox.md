@@ -29,6 +29,7 @@ as any mail which couldn't be delivered elsewhere will fallback there.
 For doing that, setup a mailbox in the wilderness, or place a mailbox anywhere in the world   
 and set as `type` (see above) either "central" or "fallback".
 ## Note 2
-You may want to connect hoppers or (modded) pipes to a mailbox to prevent mail not getting delivered due to the box beign full!
+You may want to connect hoppers or (modded) pipes to a mailbox to prevent mail not getting delivered due to the box beign full!    
+**SIDE NOTE: Not Required anymore in States 1.4.0!**
 ## Note 3
 See https://youtu.be/Sl-Ixy4u9H4

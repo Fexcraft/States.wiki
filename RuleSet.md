@@ -14,11 +14,6 @@ They been valid server-wide for every town/state the same.
 
 RuleSet/Rules allow you to change that, and you can even name it!
 - - - - -
-Do you want the Mayor to be able to change the Municipality name at will?    
-No? Vote against! Make it a rule that required council approvement!    
-Do you as Mayor not want the council to be able to kick out citizens?    
-Pass the rule change - and they won't be able to!
-- - - - -
 There are 2 Rule types, the only difference in them is that one has a "value"    
 and the other does not - it's only role is to authorize actions or not.
 

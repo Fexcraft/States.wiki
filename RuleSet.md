@@ -63,3 +63,6 @@ The first 2 values in UPPERCASE are the **"Initiator"**.
 - CITIZEN_ANY
   - usable by any citizen
 
+**Please note: if a council consists of only one member, the vote will be skipped.**    
+As such, upon creating a municipality or state, consider first to adjust all rules    
+as desired, before inviting anyone into the council.

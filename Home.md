@@ -18,6 +18,7 @@ You may want to check the [[Basic Guide]]!
     - [[Company]]
   - FSMM data
     - [[Account]]
+    - [[Money]]
     - [[Bank]]
 - Technical
   - [[RuleSet]]

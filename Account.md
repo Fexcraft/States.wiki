@@ -7,8 +7,7 @@ Save Location: /config/fsmm/accounts/<type>/<id>.json
 ```
 
 Accounts are a "feature" from **FSMM** (Fex's Small Money Mod)!    
-It seems that unlike other mods (stand Dec.2019) it allows for    
-non-player accounts!
+It seems that unlike other mods (stand Dec.2019) it allows for **non-player accounts**!
 
 That's a feature used by States! As you may have noticed, besides    
 players also Municipalities and States have their own accounts.    

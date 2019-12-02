@@ -1,4 +1,4 @@
-Welcome to the States wiki!<br>
+## Welcome to the States wiki!<br>
 This wiki is not fully done, but we hope to be able to work on it.
 
 You may want to check the [[Basic Guide]]!
@@ -19,6 +19,10 @@ You may want to check the [[Basic Guide]]!
   - FSMM data
     - [[Account]]
     - [[Bank]]
+- Technical
+  - [[RuleSet]]
+  - [[NormSet]]
+  - [[Permissions]]
 - Commands
   - Exceptional commands
     - `st-debug` - [[Debug Command]]
@@ -40,8 +44,5 @@ You may want to check the [[Basic Guide]]!
   - [[Overview Map]]
   - [[Location Update]] (GUI)
   - [[Force Loaded Chunk]]s ("Chunkloader")
-- Generic
-  - [[RuleSet]]
-  - [[NormSet]]
-  - [[Permissions]]
+- Other
   - [[Installation]]

@@ -3,6 +3,7 @@ Mailboxes are a new feature in States added in version `1.3.0` replacing the old
 Every State, Municipality, District or Player can have a mailbox, or rather, they should.   
 A Mailbox is setup as simple as that:
 1. Place a sign on a Block which can hold an inventory, it must not be a chest.
+  (note: in States 1.4.0 a block with inventory is no longer required!)
 2. Write this on the sign:
 ```
 [st-mailbox]

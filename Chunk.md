@@ -32,7 +32,7 @@ can have access to your chunk (break/place/interact with blocks)
 - `taxed` - chunks are taxable, the tax is either dependent on the district's    
 tax settings, or a custom tax for the specific chunk can be set    
 (by district manager or municipality mayor)
-- `type changed` - chunkes have various types, see bellow, a chunk can be owned by    
+- `type changed` - chunks have various types, see bellow, a chunk can be owned by    
 any of the _Protection Layers_, by Players, or Companies.
 
 ## Chunk Types

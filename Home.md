@@ -22,6 +22,7 @@ You may want to check the [[Basic Guide]]!
 - Technical
   - [[RuleSet]]
   - [[NormSet]]
+  - (Management)[[Vote]]
   - [[Permissions]]
 - Commands
   - Exceptional commands

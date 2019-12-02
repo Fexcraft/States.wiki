@@ -41,5 +41,7 @@ You may want to check the [[Basic Guide]]!
   - [[Location Update]] (GUI)
   - [[Force Loaded Chunk]]s ("Chunkloader")
 - Generic
+  - [[RuleSet]]
+  - [[NormSet]]
   - [[Permissions]]
   - [[Installation]]

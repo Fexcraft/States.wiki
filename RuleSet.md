@@ -46,7 +46,11 @@ The first 2 values in UPPERCASE are the **"Initiator"**.
 
 ### Initiators:
 - INCHARGE
-  - in a municipality - the mayor, in a state - the leader
+  - the "head" of this ruleholder
+    - in a municipality it is the mayor
+    - in a state - the leader
+    - in a district - the district manager, but if absent, the mayor
+    - in a company - the company's manager
 - COUNCIL_VOTE
   - this will trigger a vote to change a rule, which has to be    
   voted on by all **council** members

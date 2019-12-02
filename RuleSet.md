@@ -58,7 +58,7 @@ The first 2 values in UPPERCASE are the **"Initiator"**.
 - COUNCIL_ANY
   - usable by any council member
 - CITIZEN_VOTE
-  - this will trigger a vote to change a rule, which has to be
+  - this will trigger a vote to change a rule, which has to be    
   voted on by all **citizens** or by a set date
 - CITIZEN_ANY
   - usable by any citizen

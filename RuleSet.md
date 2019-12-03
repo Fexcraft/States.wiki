@@ -61,6 +61,10 @@ The first 2 values in UPPERCASE are the **"Initiator"**.
   voted on by all **citizens** or by a set date
 - CITIZEN_ANY
   - usable by any citizen
+- HIGHERINCHARGE
+  - in case a lower instance (e.g. district) should not be able to set things
+    - municipality mayor in case of districts
+    - state leader in case of municipalities
 
 **Please note: if a council consists of only one member, the vote will be skipped.**    
 As such, upon creating a municipality or state, consider first to adjust all rules    

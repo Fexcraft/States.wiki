@@ -12,7 +12,7 @@ and [[State]]s consist of Municipalities. Districts are also essential.
 The _States_ Mod for convenience and organization of Municipalities    
 holds chunks in Districts, Districts are a compound of chunks.    
 
-A districtcan be:
+A district can be:
 - `bought & sold` - you can sell districts to other municipalities that border it    
 - `taxed` - chunk tax can be set per-district, and eventually set custom tax for    
 specific chunks (e.g. linked chunks on which a factory stands)

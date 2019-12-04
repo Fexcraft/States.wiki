@@ -49,4 +49,4 @@ As of now they are:
 
 ## Command
 The default command to manage chunks and get their info is `/ck`.
-Information on how to use it you can figure out in-game by using it!
+Information on how to use it you can find out in-game by using it!

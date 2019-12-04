@@ -10,7 +10,7 @@ A [[District]] consist of [[Chunk]]s, and [[Municipality]]/ies consits of Distri
 and [[State]]s consist of Municipalities. States are currently the highest layer.    
 
 A statecan:
-- `be bought & sold` - you can sell a state to other player or fuse them   
+- `be bought & sold` - you can sell a state to another player or fuse them   
 - `have municipalities` - you can invite other municipalities to join your state
 - `tax percentage` - you can take a percentage of the tax municipalities    
 take from their citizen and chunks/properties

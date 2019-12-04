@@ -48,5 +48,5 @@ As of now they are:
 (See: [ChunkType.class](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/data/ChunkType.java))
 
 ## Command
-The default command to manage chunks and get their info is `/ck`.
+The default command to manage chunks and get their info is `/ck`.    
 Information on how to use it you can find out in-game by using it!

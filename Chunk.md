@@ -45,7 +45,7 @@ As of now they are:
 - `MUNICIPALITY` - accessible by the municipality council / state council
 - `STATEOWNED` - accessible by the state council
 
-(See: [ChunkType](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/data/ChunkType.java))
+(See: [ChunkType.class](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/data/ChunkType.java))
 
 ## Command
 The default command to manage chunks and get their info is `/ck`.

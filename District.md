@@ -47,5 +47,5 @@ Currently default are:
 (See: [DistrictType.class](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/data/DistrictType.java))
 
 ## Command
-The default command to manage districts and get their info is `/dis`.
+The default command to manage districts and get their info is `/dis`.     
 Information on how to use it you can find out in-game by using it!

@@ -28,6 +28,7 @@ You may want to check the [[Basic Guide]]!
     - `st-debug` - [[Debug Command]]
     - `st-admin` - [[Admin Command]]
     - `st-gui` - _command to open GUI_
+    - `st-rule` - _command to manage/vote on rules_
   - General Commands
     - `ck` - [[Chunk Command]]
     - `dis` - [[District Command]]

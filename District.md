@@ -6,7 +6,7 @@ Command: /dis
 Save Location: ./<world>/states/districts/<here>.json
 ```
 _Districts_ are the second protection layer of _States_.    
-A [[District]] consist of Chunks, and [[Municipality]]/ies consits of Districts,    
+A [[District]] consist of [[Chunk]]s, and [[Municipality]]/ies consits of Districts,    
 and [[State]]s consist of Municipalities. Districts are also essential.    
 
 The _States_ Mod for convenience and organization of Municipalities    

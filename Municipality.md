@@ -42,5 +42,5 @@ These are the default ones, but you can create your own on your server!
 (See: [MunicipalityType.class](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/data/MunicipalityType.java))
 
 ## Command
-The default command to manage municipalities and get their info is `/mun`.
+The default command to manage municipalities and get their info is `/mun`.    
 Information on how to use it you can find out in-game by using it!

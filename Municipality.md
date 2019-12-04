@@ -28,17 +28,19 @@ The Chunk limit is `citizen amount * chunk-per-citizen `, it is a server config.
 Every Municipality Holds it's own [[RuleSet]]!
 
 ## Municipality Types
-These are the default ones, but you can create your own on your server!
-(in order: title, citizens, districts)
-- `Hamlet`, 0-7 - 1
-- `Village`, 8-15 - 2
-- `Small Town`, 16-23, 3
-- `Town`, 24-31, 4
-- `Large Town`, 32-39, 6
-- `City`, 40-59, 8
-- `Large City`, 60-119, 10
-- `Metropolis`, 120-159, 12
-- `<name pending>`, 120+, 16
+These are the default ones, but you can create your own on your server!    
+(in order: title, citizens, districts)    
+```yml
+- Hamlet,             0-7,   1
+- Village,           8-15,   2
+- Small Town,       16-23,   3
+- Town,             24-31,   4
+- Large Town,       32-39,   6
+- City,             40-59,   8
+- Large City,      60-119,  10
+- Metropolis,     120-159,  12
+- <name pending>,    120+,  16
+```
 
 (See: [MunicipalityType.class](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/data/MunicipalityType.java))
 

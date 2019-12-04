@@ -9,9 +9,6 @@ _Municipalities_ are the third protection layer of _States_.
 A [[District]] consist of [[Chunk]]s, and [[Municipality]]/ies consits of Districts,    
 and [[State]]s consist of Municipalities. Municipalities are the most essential.    
 
-The _States_ Mod for convenience and organization of Municipalities    
-holds chunks in Districts, Districts are a compound of chunks.    
-
 A municipality can:
 - `be bought & sold` - you can sell municipalities to other states that border it    
 - `have citizen` - a municipality is a place to gather players

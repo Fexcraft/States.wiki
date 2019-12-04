@@ -23,7 +23,7 @@ District types will get essential once [[Company]]/ies get implemented.
 So for example a company of the "indutrial" type cannot buy chunks in    
 "residental" or "commercial"-type districts.
 
-A District Holds it's own [[RuleSet]]!
+Every District Holds it's own [[RuleSet]]!
 
 ## District Attributes
 - `HOUSING`,

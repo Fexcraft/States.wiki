@@ -65,6 +65,13 @@ The first 2 values in UPPERCASE are the **"Initiator"**.
   - in case a lower instance (e.g. district) should not be able to set things
     - municipality mayor in case of districts
     - state leader in case of municipalities
+- NONE
+  - be wary of this one, it could get useful if you do not want anyone to use    
+  a rule (e.g. command argument) at all, one example could be the rule to set    
+  the new mayor (`set.mayor`), that way you can prevent the current mayor or    
+  `ANY` council member to select a new mayor, so one can be choosen only via    
+  the dedicated vote command for new municipality mayor/head.
+
 
 **Please note: if a council consists of only one member, the vote will be skipped.**    
 As such, upon creating a municipality or state, consider first to adjust all rules    

@@ -37,12 +37,12 @@ Here an example taken out of a municipality config:
     "set.price": "COUNCIL_VOTE,INCHARGE"
   },
 ```
-The first 2 values in UPPERCASE are the **"Initiator"**.
-1. First Initiator is the "reviser" - this one can modify this rule    
-  that means, change who can revise or set a new "setter",
-2. Second Initiator is the "setter" - this one can change this rule's value    
-  or is authorized to execute actions bound to this rule,
-3. Third is an optional value that is only present in rules with values.
+The first 2 values in UPPERCASE are the ***permitted groups***.
+
+- First permitted group is the "reviser" - this group is able to define what group the "Setter" is defined as,
+- Second permitted group is the "setter" - this one can change this rule's value
+or is authorized to execute actions bound to this rule,
+- Third is an optional value that is only present in rules with values.
 
 ### Initiators:
 - INCHARGE

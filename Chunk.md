@@ -37,13 +37,30 @@ any of the _Protection Layers_, by Players, or Companies.
 
 ## Chunk Types
 As of now they are:
-- `NORMAL` - accessible by municipality members (default chunk type)
-- `PUBLIC` - accessible by anyone
-- `PRIVATE` - accessible by the owner/whitelist
-- `COMPANY` - accessible by the company (members/employees)
-- `DISTRICT` - accessible by the district manager / municipality council / state council
-- `MUNICIPALITY` - accessible by the municipality council / state council
-- `STATEOWNED` - accessible by the state council
+- `NORMAL`
+  - accessible by municipality members (default chunk type)
+  - when `interact only` is true, municipality members can only interact with blocks
+- `PUBLIC`
+  - accessible by anyone
+  - when `interact only` is true, blocks can be only interacted with
+- `PRIVATE`
+  - accessible by the owner and/or whitelist
+  - when `allow interact` is true, municipality members can interact with blocks
+- `COMPANY`
+  - accessible by the company (members/employees)
+  - when `allow interact` is true, any one can interact with blocks
+- `DISTRICT`
+  - accessible by the district manager / municipality council / state council
+  - when `allow interact` is true, municipality members can interact with blocks
+- `MUNICIPALITY`
+  - accessible by the municipality council / state council
+  - when `allow interact` is true, municipality members can interact with blocks
+- `STATEOWNED`
+  - accessible by the state council
+  - when `allow interact` is true, state members can interact with blocks
+- `STATEPUBLIC`
+  - accessible by any state member
+  - when `interact only` is true, statemembers can only interact with blocks
 
 (See: [ChunkType.class](https://github.com/Fexcraft/States/blob/1.12.2/src/main/java/net/fexcraft/mod/states/data/ChunkType.java))
 
